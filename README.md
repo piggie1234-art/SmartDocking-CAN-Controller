@@ -1,4 +1,4 @@
-# SmartDocking-CAN-Controller (智能插合CAN控制系统)
+# SmartDocking-CAN-Controller智能插合CAN控制系统
 
 ## 项目简介
 本项目是一个基于 Python 和 PySide6 开发的工业控制终端，专门用于通过 CAN 总线远程控制多轴运动平台及插合机构。系统集成了实时视频监控、电机精准运动控制（X/Y/Z轴）、电缸卸载与拔出控制、以及 LED 亮度调节等功能。
@@ -18,7 +18,7 @@
 
 ## 文件结构说明
 - `main.py`: 程序主入口，处理 UI 交互逻辑与多线程控制。
-- `CANTransmitter.py`: CAN 通讯核心模块，负责与底层硬件（ControlCAN.dll）交互。
+- `CANTransmitter.py`: CAN 通讯核心模块
 - `UpcontrolInfo.py`: 状态维护模块，处理控制指令的下发与反馈解析。
 - `ImageReader.py`: 视频流读取模块，支持 OpenCV 图像处理。
 - `Ui_untitled.py`: 由 Qt Designer 生成的界面 UI 定义。
@@ -26,7 +26,7 @@
 - `icons/`: 包含界面所需的各种控制按钮图标。
 
 ## 环境要求
-- **操作系统**: Windows (需使用 `ControlCAN.dll`)
+- **操作系统**: Windows 
 - **Python 版本**: 3.8+
 - **依赖库**:
   - `PySide6`: 用于构建 GUI 界面。
